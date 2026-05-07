@@ -1,0 +1,15 @@
+{
+	"name": "adf-pipelines-demos",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Enabled",
+			"editable": true
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "04e383c7-8021-4bdb-abf7-721ecf4c45f1",
+		"tenantId": "7e935ed8-7e0a-4cb2-88e6-6b6fbaafde90"
+	}
+}
